@@ -55,10 +55,9 @@ object ModuleKnockbackDisplacement : ClientModule("KnockbackDisplacement", Modul
 
     private val modes = choices<DisplacementMode>("Mode", 0) {
         arrayOf(
-            DisplacementMode.Push(it),
+            DisplacementMode.Left(it),
+            DisplacementMode.Right(it),
             DisplacementMode.Pull(it),
-            DisplacementMode.Upward(it),
-            DisplacementMode.Horizontal(it),
             DisplacementMode.Custom(it)
         )
     }.apply(::tagBy)
